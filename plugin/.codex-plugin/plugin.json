@@ -15,7 +15,7 @@
     "shortDescription": "Adaptive AI tutor with rigorous feedback"
   },
   "name": "personal-tutor",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "An adaptive, assessment-driven personal tutor that teaches any subject from the learner's current level to their target level, reinforces weak areas, and continuously improves through learner feedback.",
   "author": {
     "name": "Vivek Rai",
