@@ -4,7 +4,7 @@
 
 Zamoora - Personal Tutor helps learners progress from their current level towards a defined target level. It builds a course roadmap, teaches one section at a time, assesses understanding, identifies knowledge gaps, and adapts future teaching using assessment results and learner feedback.
 
-- **Current release:** v1.3.0
+- **Current release:** v1.4.0
 - **Project type:** ChatGPT plugin containing a tutoring skill
 - **Distribution:** Free and open source
 - **License:** MIT
